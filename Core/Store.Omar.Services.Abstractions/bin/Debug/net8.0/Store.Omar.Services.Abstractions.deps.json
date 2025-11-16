@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Store.Omar.Services.Abstractions/1.0.0": {
+        "dependencies": {
+          "Store.Omar.Shared": "1.0.0"
+        },
+        "runtime": {
+          "Store.Omar.Services.Abstractions.dll": {}
+        }
+      },
+      "Store.Omar.Shared/1.0.0": {
+        "runtime": {
+          "Store.Omar.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Store.Omar.Services.Abstractions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Store.Omar.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

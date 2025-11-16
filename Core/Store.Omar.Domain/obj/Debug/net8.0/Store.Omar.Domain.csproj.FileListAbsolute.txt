@@ -1,0 +1,11 @@
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\bin\Debug\net8.0\Store.Omar.Domain.deps.json
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\bin\Debug\net8.0\Store.Omar.Domain.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\bin\Debug\net8.0\Store.Omar.Domain.pdb
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\Store.Omar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\Store.Omar.Domain.AssemblyInfoInputs.cache
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\Store.Omar.Domain.AssemblyInfo.cs
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\Store.Omar.Domain.csproj.CoreCompileInputs.cache
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\Store.Omar.Domain.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\refint\Store.Omar.Domain.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\Store.Omar.Domain.pdb
+D:\C# projects\Store.Omar\Core\Store.Omar.Domain\obj\Debug\net8.0\ref\Store.Omar.Domain.dll

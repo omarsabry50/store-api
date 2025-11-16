@@ -1,0 +1,6 @@
+@Store.Omar.Web_HostAddress = http://localhost:5234
+
+GET {{Store.Omar.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

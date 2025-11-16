@@ -1,0 +1,11 @@
+D:\C# projects\Store.Omar\Store.Omar.Shared\bin\Debug\net8.0\Store.Omar.Shared.deps.json
+D:\C# projects\Store.Omar\Store.Omar.Shared\bin\Debug\net8.0\Store.Omar.Shared.dll
+D:\C# projects\Store.Omar\Store.Omar.Shared\bin\Debug\net8.0\Store.Omar.Shared.pdb
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\Store.Omar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\Store.Omar.Shared.AssemblyInfoInputs.cache
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\Store.Omar.Shared.AssemblyInfo.cs
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\Store.Omar.Shared.csproj.CoreCompileInputs.cache
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\Store.Omar.Shared.dll
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\refint\Store.Omar.Shared.dll
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\Store.Omar.Shared.pdb
+D:\C# projects\Store.Omar\Store.Omar.Shared\obj\Debug\net8.0\ref\Store.Omar.Shared.dll

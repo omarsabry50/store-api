@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# projects\\Store.Omar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C109D2-675D-459B-80DE-E7BD685315D6}|Insfrastructure\\Store.Omar.Presentation\\Store.Omar.Presentation.csproj|d:\\c# projects\\store.omar\\insfrastructure\\store.omar.presentation\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C109D2-675D-459B-80DE-E7BD685315D6}|Insfrastructure\\Store.Omar.Presentation\\Store.Omar.Presentation.csproj|solutionrelative:insfrastructure\\store.omar.presentation\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87C046FC-66A8-48CA-96DA-2168FB1720A3}|Core\\Store.Omar.Services\\Store.Omar.Services.csproj|d:\\c# projects\\store.omar\\core\\store.omar.services\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87C046FC-66A8-48CA-96DA-2168FB1720A3}|Core\\Store.Omar.Services\\Store.Omar.Services.csproj|solutionrelative:core\\store.omar.services\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 285,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\C# projects\\Store.Omar\\Core\\Store.Omar.Services\\Products\\ProductService.cs",
+              "RelativeDocumentMoniker": "Core\\Store.Omar.Services\\Products\\ProductService.cs",
+              "ToolTip": "D:\\C# projects\\Store.Omar\\Core\\Store.Omar.Services\\Products\\ProductService.cs",
+              "RelativeToolTip": "Core\\Store.Omar.Services\\Products\\ProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:17:30.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\C# projects\\Store.Omar\\Insfrastructure\\Store.Omar.Presentation\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Insfrastructure\\Store.Omar.Presentation\\ProductsController.cs",
+              "ToolTip": "D:\\C# projects\\Store.Omar\\Insfrastructure\\Store.Omar.Presentation\\ProductsController.cs",
+              "RelativeToolTip": "Insfrastructure\\Store.Omar.Presentation\\ProductsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:13:23.398Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

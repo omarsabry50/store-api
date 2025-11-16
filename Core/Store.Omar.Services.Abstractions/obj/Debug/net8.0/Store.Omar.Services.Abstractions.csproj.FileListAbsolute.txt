@@ -1,0 +1,15 @@
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\bin\Debug\net8.0\Store.Omar.Services.Abstractions.deps.json
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\bin\Debug\net8.0\Store.Omar.Services.Abstractions.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\bin\Debug\net8.0\Store.Omar.Services.Abstractions.pdb
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\bin\Debug\net8.0\Store.Omar.Shared.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\bin\Debug\net8.0\Store.Omar.Shared.pdb
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.csproj.AssemblyReference.cache
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.AssemblyInfoInputs.cache
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.AssemblyInfo.cs
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.csproj.CoreCompileInputs.cache
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Om.9409535F.Up2Date
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\refint\Store.Omar.Services.Abstractions.dll
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\Store.Omar.Services.Abstractions.pdb
+D:\C# projects\Store.Omar\Core\Store.Omar.Services.Abstractions\obj\Debug\net8.0\ref\Store.Omar.Services.Abstractions.dll
